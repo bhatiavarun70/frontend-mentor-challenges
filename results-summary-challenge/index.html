@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./index.css" />
+  <title>Frontend Mentor | Results summary component</title>
+  <script defer>
+    const getJsonData = async () => {
+      try{
+        const response = await fetch('./data.json');
+        if(!response.ok){
+          throw new Error('HTTP error' + response.status);
+        }
+        const data = await response.json();
+        console.log('data', data)
+      } catch(e){
+
+      }
+
+    }
+  </script>
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+</head>
+<body>
+  <div class="results-summary-card"> 
+    <div class="summary-section bg-gradient">
+      <div class="text-subtitle text-pale-blue">
+        Your Result
+      </div>
+      <div class="score-circle circle-bg-gradient">
+        <div class="text-primary text-white">76</div>
+        <div class="text-paragraph text-light-lavender">of 100</div>
+      </div>
+      <div class="summary-details">
+        <div class="text-heading text-white">
+          Great
+        </div>
+        <div class="text-paragraph text-light-lavender">
+          You have scored higher than 65% people who have taken this test
+        </div>
+      </div>
+    </div>
+    <div class="details-section">
+      <div class="text-heading text-heading-mobile text-dark-grey-blue">Summary</div>
+      <div class="summary-card-section">
+        <div class="summary-card" style="background-color: #ff575720; color: hsl(0, 100%, 67%);">
+          <div class="summary-card-title">
+            <img src="./assets/images/icon-reaction.svg" />
+            <div>Reaction</div>
+          </div>
+          <div class="summary-card-score">
+            <p class="summary-card-current-score">80</p>
+            <p class="summary-card-total-score">/100</p>
+          </div>
+        </div>
+        <div class="summary-card" style="background-color: #ffb01f20; color: hsl(39, 100%, 56%)">
+          <div class="summary-card-title">
+            <img src="./assets/images/icon-memory.svg" />
+            <div>Memory</div>
+          </div>
+          <div class="summary-card-score">
+            <p class="summary-card-current-score">92</p>
+            <p class="summary-card-total-score">/100</p>
+          </div>
+        </div>
+        <div class="summary-card" style="background-color: #00bd9120; color: hsl(166, 100%, 37%);">
+          <div class="summary-card-title">
+            <img src="./assets/images/icon-verbal.svg" />
+            <div>Verbal</div>
+          </div>
+          <div class="summary-card-score">
+            <p class="summary-card-current-score">61</p>
+            <p class="summary-card-total-score">/100</p>
+          </div>
+        </div>
+        <div class="summary-card" style="background-color: #1125d420; color: hsl(234, 85%, 45%);">
+          <div class="summary-card-title">
+            <img src="./assets/images/icon-visual.svg" />
+            <div>Visual</div>
+          </div>
+          <div class="summary-card-score">
+            <p class="summary-card-current-score">73</p>
+            <p class="summary-card-total-score">/100</p>
+          </div>
+        </div>
+      </div>
+      <div class="summary-section-cta">
+        <button class="btn-continue">Continue</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

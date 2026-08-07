@@ -1,0 +1,301 @@
+@font-face {
+    font-family: HankenGrotesk-Variable;
+    src: url('./assets/fonts/HankenGrotesk-VariableFont_wght.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: HankenGrotesk-Variable;
+    src: url('./assets/fonts/static/HankenGrotesk-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: HankenGrotesk-Variable;
+    src: url('./assets/fonts/static/HankenGrotesk-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+.text-paragraph {
+    font-family: HankenGrotesk-Variable;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.text-subtitle {
+    font-family: HankenGrotesk-Variable;
+    font-weight: 500;
+    font-size: 22px;
+}
+
+.text-primary {
+    font-family: HankenGrotesk-Variable;
+    font-weight: 800;
+    font-size: 48px;
+}
+
+.text-heading {
+    font-family: HankenGrotesk-Variable;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.text-white {
+    color: hsl(0, 0%, 100%);
+}
+
+.text-pale-blue {
+    color: hsl(221, 100%, 96%);
+}
+
+.text-light-lavender {
+    color: hsl(241, 100%, 89%);
+}
+
+.text-dark-grey-blue {
+    color: hsl(224, 30%, 27%);
+}
+
+.score-circle {
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+    align-self: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.bg-gradient {
+    background-image: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+}
+
+.circle-bg-gradient {
+    background-image: linear-gradient(to bottom, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+}
+
+.summary-card-current-score {
+    color: hsl(224, 30%, 27%);
+}
+
+.summary-card-total-score {
+    color: grey;
+}
+
+.btn-continue {
+    background-color: hsl(224, 30%, 27%);
+    color: white;
+    border-radius: 32px;
+    width: 100%;
+    padding: 16px;
+    font-family: HankenGrotesk-Variable;
+    font-size: 16px;
+}
+
+@media (min-width: 375px) {
+    body {
+        margin: 0;
+        display: block;
+        width: 100%;
+    }
+
+    .results-summary-card {
+        display: flex;
+        height: 100%;
+        flex-direction: column;
+        background-color: white;
+        border-radius: 20px;
+    }
+
+    .text-subtitle {
+        font-size: 16px;
+    }
+
+    .text-primary {
+        font-size: 32px;
+    }
+
+    .text-paragraph {
+        font-size: 16px;
+    }
+
+    .text-heading {
+        font-size: 24px;
+    }
+
+    .text-heading-mobile {
+        font-size: 16px;
+    }
+
+    .score-circle {
+        width: 125px;
+        height: 125px;
+    }
+
+    .summary-section {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 16px;
+        border-bottom-right-radius: 20px;
+        border-bottom-left-radius: 20px;
+        text-align: center;
+    }
+
+    .summary-details {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .details-section {
+        display: flex;
+        gap: 12px;
+        border-radius: 20px;
+        flex-direction: column;
+        background-color: white;
+        padding-top: 18px;
+        padding-bottom: 18px;
+        padding-right: 32px;
+        padding-left: 32px;
+    }
+
+    .summary-card-section {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .summary-card {
+        padding: 10px;
+        height: 32px;
+        align-items: center;
+        font-family: HankenGrotesk-Variable;
+        font-size: 16px;
+        display: flex;
+        justify-content: space-between;
+        border-radius: 12px;
+    }
+
+    .summary-card-title {
+        display: flex;
+        gap: 8px;
+    }
+
+    .summary-card-score {
+        display: flex;
+    }
+}
+
+@media (min-width: 768px) {
+    body {
+        height: 100vh;
+        background-color: hsl(221, 100%, 96%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .text-paragraph {
+        font-size: 18px;
+    }
+
+    .text-subtitle {
+        font-size: 22px;
+    }
+
+    .text-primary {
+        font-size: 48px;
+    }
+
+    .text-heading {
+        font-size: 24px;
+    }
+
+    .results-summary-card {
+        display: flex;
+        height: max-content;
+        flex-direction: row;
+        background-color: white;
+        border-radius: 20px;
+    }
+
+    .summary-section {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 250px;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 32px;
+        border-radius: 20px;
+        text-align: center;
+    }
+
+    .score-circle {
+        height: 200px;
+        width: 200px;
+    }
+
+    .summary-details {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .details-section {
+        display: flex;
+        border-top-right-radius: 20px;
+        border-bottom-right-radius: 20px;
+        height: 100%;
+        flex-direction: column;
+        background-color: white;
+        width: 250px;
+        padding: 32px;
+        justify-content: space-between;
+    }
+
+    .summary-card-section {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .summary-card {
+        padding: 10px;
+        height: 32px;
+        align-items: center;
+        font-family: HankenGrotesk-Variable;
+        font-size: 16px;
+        display: flex;
+        justify-content: space-between;
+        border-radius: 12px;
+    }
+
+    .summary-card-title {
+        display: flex;
+        gap: 8px;
+    }
+
+    .summary-card-score {
+        display: flex;
+    }
+}
+
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
