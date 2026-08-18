@@ -1,0 +1,227 @@
+p,
+h1 {
+    margin: 0;
+}
+
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.poppins-medium {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.poppins-semibold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+body {
+    min-height: 100dvh;
+    display: flex;
+    background-color: hsl(0, 100%, 74%)
+}
+
+.intro-component-container {
+    display: flex;
+}
+
+.intro-section {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.form-wrapper {
+    background-color: white;
+    border-radius: 12px;
+}
+
+.form-main {
+    display: flex;
+    flex-direction: column;
+}
+
+.banner-btn {
+    color: white;
+    padding: 16px;
+    background-color: hsl(248, 32%, 49%);
+    border-radius: 12px;
+}
+
+input {
+    padding: 16px;
+    border: 1px solid silver;
+    border-radius: 12px;
+}
+
+input.error {
+    border: 1px solid hsl(0, 100%, 74%);
+}
+
+input:focus {
+    border: 1px solid hsl(246, 25%, 77%);
+}
+
+input.error:focus {
+    border: 1px solid hsl(0, 100%, 74%);
+}
+
+.input-error-text {
+    color: hsl(0, 100%, 74%);
+    display: flex;
+    align-self: flex-end;
+}
+
+.form-submit-btn {
+    cursor: pointer;
+    padding: 16px;
+    background-color: hsl(154, 59%, 51%);
+    color: white;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    text-transform: capitalize;
+}
+
+.form-submit-btn:hover {
+    background-color: hsl(154, 59%, 66%);
+    ;
+}
+
+.form-terms-text {
+    font-size: 12px;
+    text-align: center;
+    color: silver;
+}
+
+.terms-text {
+    font-style: normal;
+    color: hsl(0, 100%, 74%);
+}
+
+.input-container {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+}
+
+.error-icon {
+    display: none;
+    position: absolute;
+    align-self: center;
+    right: 0;
+    padding: 15px;
+}
+
+@media (min-width: 375px) {
+    body {
+        background-image: url('./images/bg-intro-mobile.png');
+    }
+
+    .intro-component-container {
+        flex-direction: column;
+        padding: 16px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .intro-section {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px;
+        text-align: center;
+    }
+
+    .form-section {
+        padding: 16px;
+    }
+
+    .intro-section-heading {
+        font-size: 32px;
+    }
+
+    .intro-section-subheading {
+        font-size: 16px;
+    }
+
+    .banner-btn {
+        text-align: center;
+    }
+
+    .form-wrapper {
+        padding: 24px;
+    }
+
+    .form-main {
+        gap: 16px;
+    }
+}
+
+@media (min-width: 768px) {
+    body {
+        background-image: url('./images/bg-intro-desktop.png');
+    }
+
+    .intro-component-container {
+        flex-direction: row;
+        padding: 48px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .intro-section {
+        flex-direction: column;
+        gap: 8px;
+        padding: 24px;
+        text-align: left;
+    }
+
+    .form-section {
+        padding: 24px;
+    }
+
+    .intro-section-heading {
+        font-size: 48px;
+    }
+
+    .intro-section-subheading {
+        font-size: 16px;
+    }
+
+    .form-wrapper {
+        padding: 24px;
+    }
+
+    .form-main {
+        gap: 16px;
+    }
+}

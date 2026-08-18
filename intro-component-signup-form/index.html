@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./index.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Intro component with sign up form</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+</head>
+<body>
+  <main class="intro-component-container">
+    <div class="intro-section">
+      <h1 class="intro-section-heading poppins-bold">Learn to code by watching others</h1>
+      <p class="intro-section-subheading poppins-regular">See how experienced developers solve problems in real-time. Watching scripted tutorials is great, 
+        but understanding how developers think is invaluable.</p>
+      </div>
+    <div class="form-section">
+      <div class="banner-btn">
+        <p class="poppins-bold">Try it free 7 days</p><p class="poppins-regular">then $20/mo. thereafter</p>
+      </div>
+      <div class="form-wrapper">
+        <form id="intro-form" class="form-main">
+          <div class="input-container">
+            <input class="poppins-semibold inputfield" name="firstName" type="text" placeholder="FirstName"/>
+            <img class="error-icon" src="./images/icon-error.svg" alt="error-icon"/>
+            <p class="poppins-regular input-error-text"></p>
+          </div>
+          <div class="input-container">
+            <input class="poppins-semibold inputfield" name="lastName" type="text" placeholder="LastName"/>
+            <img class="error-icon" src="./images/icon-error.svg" alt="error-icon"/>
+            <p class="poppins-regular input-error-text"></p>
+          </div>
+          <div class="input-container">
+            <input class="poppins-semibold inputfield" name="email" type="email" placeholder="Email"/>
+            <img class="error-icon" src="./images/icon-error.svg" alt="error-icon"/>
+            <p class="poppins-regular input-error-text"></p>
+          </div>
+          <div class="input-container">
+            <input class="poppins-semibold inputfield" name="password" type="password" placeholder="Password"/>
+            <img class="error-icon" src="./images/icon-error.svg" alt="error-icon"/>
+            <p class="poppins-regular input-error-text"></p>
+          </div>
+          <button class="form-submit-btn poppins-semibold" type="submit">CLAIM YOUR FREE TRIAL</button>
+          <p class="form-terms-text poppins-medium">By clicking the button, you are agreeing to our <em class="terms-text">Terms and Services</em></p>
+        </form>
+      </div>
+    </div>
+  </main>
+  <script src="./index.js"></script>
+</body>
+</html>
