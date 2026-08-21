@@ -1,0 +1,107 @@
+:root {
+    --grey-100: hsl(214, 17%, 92%);
+    --grey-200: hsl(0, 0%, 81%);
+    --grey-400: hsl(224, 10%, 45%);
+    --grey-500: hsl(217, 19%, 35%);
+    --dark-blue: hsl(219, 29%, 14%);
+    --purple-50: hsl(260, 100%, 95%);
+    --purple-300: hsl(264, 82%, 80%);
+    --purple-500: hsl(263, 55%, 52%);
+}
+
+.barlow-semi-condensed-extralight {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.barlow-semi-condensed-light {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.barlow-semi-condensed-regular {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.barlow-semi-condensed-medium {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.barlow-semi-condensed-semibold {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+body {
+    background-color: var(--grey-100);
+}
+
+.grid-container {
+    min-height: 100dvh;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    gap: 1.5rem;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "box-1"
+        "box-2"
+        "box-3"
+        "box-4"
+        "box-5";
+}
+
+.box {
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.profile-image {
+    border-radius: 50%;
+}
+
+.profile {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.profile-user {
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonial-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+@media (min-width: 768px) {
+    .grid-container {
+        padding: 2rem;
+        align-content: center;
+        grid-template-areas:
+            "box-1 box-1 box-2 box-5"
+            "box-3 box-4 box-4 box-5";
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .box-1 {
+        background: url('./images/bg-pattern-quotation.svg');
+        background-repeat: no-repeat;
+        background-position: 90% 0%;
+    }
+}
