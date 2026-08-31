@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./index.css">
+  <title>Frontend Mentor | News homepage</title>
+
+</head>
+<body>
+  <div class="menu-overlay"></div>
+  <nav class="nav-container">
+    <img class="nav-logo" src="./assets/images/logo.svg" alt="logo image"/>
+    <button class="hamburger-btn" aria-label="Open menu">
+      <img src="./assets/images/icon-menu.svg" alt="menu open icon"/>
+    </button>
+    <div class="nav-menu-container">
+      <button class="close-btn" aria-label="Close menu">
+        <img src="./assets/images/icon-menu-close.svg" alt="menu close icon"/>
+      </button>
+      <ul class="nav-menu-wrapper">
+        <li class="nav-menu-item inter-variable-regular">Home</li>
+        <li class="nav-menu-item inter-variable-regular">New</li>
+        <li class="nav-menu-item inter-variable-regular">Popular</li>
+        <li class="nav-menu-item inter-variable-regular">Trending</li>
+        <li class="nav-menu-item inter-variable-regular">Categories</li>
+      </ul>
+    </div>
+  </nav>
+  <div class="grid-container">
+    <div class="banner-img" style="grid-area: banner;"></div>
+    <div class="banner-heading inter-variable-extraBold" style="font-size: 3rem; color: var(--very-dark-blue); grid-area: banner-heading">
+      The Bright Future of Web 3.0?
+    </div>
+    <div class="banner-info" style="grid-area: banner-info;">
+      <div class="inter-variable-regular" style="color: var(--dark-grayish-blue);">
+        We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. 
+        But is it really fulfilling its promise?
+      </div>
+      <button class="read-more-btn inter-variable-bold">
+        READ MORE
+      </button>
+    </div>
+    <div class="new-news-links" style="height: 100%; grid-area: news-section;">
+      <div class="inter-variable-bold news-heading" style="font-size: 2rem; color: var(--soft-orange);">New</div>
+      <div class="news-link-section">
+        <div class="news-link-item">
+          <div class="inter-variable-bold news-link-heading">Hydrogen VS Electric Cars</div>
+          <div class="news-link-description inter-variable-regular" style="color: var(--grayish-blue);">Will hydrogen-fueled cars ever catch up to EVs?</div>
+        </div>
+        <hr>
+        <div class="news-link-item">
+          <div class="inter-variable-bold news-link-heading">The Downsides of AI Artistry</div>
+          <div class="inter-variable-regular" style="color: var(--grayish-blue);">What are the possible adverse effects of on-demand AI image generation?</div>
+        </div>
+        <hr>
+        <div class="news-link-item">
+          <div class="inter-variable-bold news-link-heading">Is VC Funding Drying Up?</div>
+          <div class="inter-variable-regular" style="color: var(--grayish-blue);">Private funding by VC firms is down 50% YOY. We take a look at what that means.</div>
+        </div>
+      </div>
+    </div>
+    <div class="articles-section" style="grid-area: articles;">
+      <div class="articles-section-wrapper">
+        <div class="article-card">
+          <img src="./assets/images/image-retro-pcs.jpg" alt="article card image"/>
+          <div class="article-info">
+            <div class="inter-variable-extraBold" style="color: var(--soft-red); font-size: 2rem;">01</div>
+            <div class="article-card-heading inter-variable-extraBold" style="font-size: 1.5rem;">Reviving Retro PCs</div>
+            <div class="article-card-description inter-variable-regular" style="color: var(--dark-grayish-blue);">What happens when old PCs are given modern upgrades?</div>
+          </div>
+        </div>
+        <div class="article-card">
+          <img src="./assets/images/image-top-laptops.jpg" alt="article card image"/>
+          <div class="article-info">
+            <div class="inter-variable-extraBold" style="color: var(--soft-red); font-size: 2rem;">02</div>
+            <div class="article-card-heading inter-variable-extraBold" style="font-size: 1.5rem;">Top 10 Laptops of 2022</div>
+            <div class="article-card-description inter-variable-regular" style="color: var(--dark-grayish-blue);">Our best picks for various needs and budgets.</div>
+          </div>
+        </div>
+        <div class="article-card">
+          <img src="./assets/images/image-gaming-growth.jpg" alt="article card image"/>
+          <div class="article-info">
+            <div class="inter-variable-extraBold" style="color: var(--soft-red); font-size: 2rem;">03</div>
+            <div class="article-card-heading inter-variable-extraBold" style="font-size: 1.5rem;">The Growth of Gaming</div>
+            <div class="article-card-description inter-variable-regular" style="color: var(--dark-grayish-blue);">How the pandemic has sparked fresh opportunities.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./index.js"></script>
+</body>
+</html>
